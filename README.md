@@ -213,7 +213,7 @@ This analysis shows that in marketing, who you target matters more than what you
 ## Project Structure
 
 ```
-marketing-campaign-roi-analysis/
+Customer-Targeting-Campaign-Optimization-Analysis/
 │
 ├── marketing_campaign_analysis.ipynb  ← Full analysis notebook
 ├── targeting_recommendations.xlsx     ← Excel deliverable (3 sheets + chart)
