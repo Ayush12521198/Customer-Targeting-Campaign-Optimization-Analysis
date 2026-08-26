@@ -233,7 +233,7 @@ marketing-campaign-roi-analysis/
 
 1. Clone this repo
    ```bash
-   git clone https://github.com/analytics-ak/marketing-campaign-roi-analysis.git
+   git clone https://github.com/Ayush12521198/Customer-Targeting-Campaign-Optimization-Analysis
    ```
 2. Install required libraries
    ```bash
