@@ -1,6 +1,7 @@
 <div align="center">
 
-# Customer Targeting & Campaign Effectiveness Analysis
+# Customer Targeting & Campaign Optimization Analysis
+Publi Analysis
 
 **Python | MySQL | Pandas | Matplotlib | Seaborn | Excel**
 
